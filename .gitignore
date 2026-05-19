@@ -1,0 +1,4 @@
+.env
+*.so
+*.log
+__pycache__/
